@@ -608,6 +608,9 @@ Himanshu Beniwal, Kowsik Nandagopan D, Mayank Singh. [[paper](https://arxiv.org/
  Paul Youssef, Zhixue Zhao, Daniel Braun, Jörg Schlötterer, Christin Seifert. [[paper](https://arxiv.org/abs/2502.02958)]
 51. **Constraining Sequential Model Editing with Editing Anchor Compression**. <br />
 Hao-Xiang Xu, Jun-Yu Ma, Zhen-Hua Ling, Ningyu Zhang, Jia-Chen Gu. [[paper](https://arxiv.org/abs/2503.00035)]
+52. **Towards Mechanistically Understanding Why Memorized Knowledge Fails to Generalize in Large Language Model Finetuning**<br />
+ Lu Dai, Ziyang Rao, Yili Wang, Hanqing Wang, Hao Liu, Hui Xiong. [[paper](https://arxiv.org/abs/2607.08393)] [[code](https://github.com/stellaludai/Mem2Gen)]
+
 ## 🧰 Resources
 
 ### Benchmarks and Tasks
