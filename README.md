@@ -610,6 +610,8 @@ Himanshu Beniwal, Kowsik Nandagopan D, Mayank Singh. [[paper](https://arxiv.org/
 Hao-Xiang Xu, Jun-Yu Ma, Zhen-Hua Ling, Ningyu Zhang, Jia-Chen Gu. [[paper](https://arxiv.org/abs/2503.00035)]
 52. **Towards Mechanistically Understanding Why Memorized Knowledge Fails to Generalize in Large Language Model Finetuning**<br />
  Lu Dai, Ziyang Rao, Yili Wang, Hanqing Wang, Hao Liu, Hui Xiong. [[paper](https://arxiv.org/abs/2607.08393)] [[code](https://github.com/stellaludai/Mem2Gen)]
+53. **20,000 Facts Learned in Sequence Inside a 7B Model's Weights: Answers and LLM-Judge Verdicts (ZsRE, WILD protocol)** <br />
+    EagleAI. [[report](https://doi.org/10.5281/zenodo.25370389)] [[data](https://huggingface.co/datasets/EagleAILabs/zsre-20k)] [[code](https://github.com/EAGLEAICL/zsre-20k)]
 
 ## 🧰 Resources
 
